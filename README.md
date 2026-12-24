@@ -44,9 +44,9 @@ I build with Python and FastAPI, and integrate LLMs into applications with clear
 </td></tr>
 <tr><td>
 <h3>🧠 <a href="https://github.com/Nithish-kumar-git/evidence-grounded-rag">Evidence-Grounded RAG</a></h3>
-<p>A supervised <strong>local prototype</strong> for asking questions about synthetic PDF and TXT documents. Includes extraction, configurable chunking, Gemini embeddings, pgvector retrieval, citation and quote checks, and insufficient-evidence abstention.</p>
+<p>Ask questions about PDF and TXT documents and see the exact line each answer came from. The <strong>live demo</strong> has fictional sample documents and lets visitors try their own. Uses Gemini embeddings, pgvector retrieval and quote checks, and says so when the documents don’t have the answer.</p>
 <p><strong>Stack:</strong> Python · FastAPI · React · PostgreSQL/pgvector · Gemini<br/>
-<a href="https://github.com/Nithish-kumar-git/evidence-grounded-rag">Source</a> · <a href="https://nithish-portfolio-seven.vercel.app/">Portfolio overview</a></p>
+<a href="https://github.com/Nithish-kumar-git/evidence-grounded-rag">Source</a> · <a href="https://evidence-grounded-rag-liard.vercel.app/">Live demo</a> · <a href="https://nithish-portfolio-seven.vercel.app/work/rag/">Case study</a></p>
 </td></tr>
 <tr><td>
 <h3>🟣 <a href="https://github.com/Nithish-kumar-git/fwms-workload-system">Faculty Workload Management System</a></h3>
@@ -66,7 +66,7 @@ I build with Python and FastAPI, and integrate LLMs into applications with clear
 <summary><strong>Project verification notes</strong></summary>
 
 - **Finora:** The demo and backend health endpoint returned HTTP 200 on 27 October 2026. The deployed frontend revision could not be matched to the latest source. The documented local functional checkpoint passed 189 frontend tests, 95 backend tests, and a production build. Personal cloud synchronization is not connected.
-- **Evidence-Grounded RAG:** The documented offline Phase 7 candidate passed 77 backend tests and 10 frontend tests. Live Gemini and database integration were not re-verified; there is no public app deployment.
+- **Evidence-Grounded RAG:** The public demo was checked by hand with live Gemini and Neon pgvector on 25 December 2026: sample questions, questions with no answer, and PDF and TXT uploads. 96 backend and 16 frontend tests pass offline, and 6 more run against a real pgvector database. Answer quality has not been measured at scale.
 - **FWMS:** The recruiter UI returned HTTP 200, while the Render backend health endpoint showed a 503 loading page during the last check; full workflows were not verified. No live table or API count, nine-rule claim, or institutional deployment claim is made here.
 - **Chit Fund Analytics:** At the documented repair checkpoint, 498 Vitest tests passed and 17 placeholder integration tests were skipped. Isolated database checks passed; full Supabase Auth/Data API/RLS integration and deployment of the repaired commit remain unconfirmed.
 
