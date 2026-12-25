@@ -65,10 +65,10 @@ I build with Python and FastAPI, and integrate LLMs into applications with clear
 <details>
 <summary><strong>Project verification notes</strong></summary>
 
-- **Finora:** The demo and backend health endpoint returned HTTP 200 on 27 October 2026. The deployed frontend revision could not be matched to the latest source. The documented local functional checkpoint passed 189 frontend tests, 95 backend tests, and a production build. Personal cloud synchronization is not connected.
+- **Finora:** The demo and backend health endpoint returned HTTP 200 on 27 October 2026. The latest recorded runs on 24 December 2026 passed 191 frontend tests, 101 backend tests, and a production build. Personal cloud synchronization is not connected.
 - **Evidence-Grounded RAG:** The public demo was checked by hand with live Gemini and Neon pgvector on 25 December 2026: sample questions, questions with no answer, and PDF and TXT uploads. 96 backend and 16 frontend tests pass offline, and 6 more run against a real pgvector database. Answer quality has not been measured at scale.
 - **FWMS:** The recruiter UI returned HTTP 200, while the Render backend health endpoint showed a 503 loading page during the last check; full workflows were not verified. No live table or API count, nine-rule claim, or institutional deployment claim is made here.
-- **Chit Fund Analytics:** At the documented repair checkpoint, 498 Vitest tests passed and 17 placeholder integration tests were skipped. Isolated database checks passed; full Supabase Auth/Data API/RLS integration and deployment of the repaired commit remain unconfirmed.
+- **Chit Fund Analytics:** In the latest recorded run (21 December 2026), 502 Vitest tests passed and 17 placeholder integration tests were skipped. Isolated database checks passed; full Supabase Auth/Data API/RLS integration and deployment of the repaired commit remain unconfirmed.
 
 </details>
 
