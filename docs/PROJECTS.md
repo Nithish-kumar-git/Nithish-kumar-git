@@ -34,7 +34,7 @@ Read-only, kept for reference.
 | Project | Latest recorded tests | Known limits |
 |:--|:--|:--|
 | Evidence-Grounded RAG | 96 backend, 16 frontend, and 6 against a real pgvector database. Hosted demo checked by hand with live Gemini on 25 December 2026. | Answer quality has not been measured at scale. A matching quote does not prove an answer is right. |
-| Finora | 191 frontend and 101 backend, 24 December 2026. | Personal cloud sync is not connected. The demo assistant does not see your edits. |
+| Finora | 86 frontend and 101 backend, 1 January 2027. | The signed-in side is for one household. The demo assistant does not see your edits. |
 | FWMS | Security, final approval and allocation tests pass on every change, 22 December 2026. | The dependency check is red: Pillow has a published advisory with no fixed release. FWMS does not call the affected function. Some older database tests are out of date. |
 | Chit Fund Analytics | 502 passed and 17 placeholders skipped, 21 December 2026. | Not production-ready financial software. Sign-in and row-level security have not been tested together end to end. |
 | Home Budget | Runs on every change. | Data lives in one browser. Clearing browser data deletes it. |

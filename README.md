@@ -18,10 +18,10 @@ I'm an MCA graduate looking for **junior AI developer and backend engineering ro
 <p><a href="https://evidence-grounded-rag-liard.vercel.app/">Live demo</a> · <a href="https://nithish-portfolio-seven.vercel.app/work/rag/">Case study</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Nithish-kumar-git/family-finance-tracker"><img src="assets/projects/finora.jpg" alt="Finora: the Gemini assistant with suggested questions" /></a>
+<a href="https://github.com/Nithish-kumar-git/family-finance-tracker"><img src="assets/projects/finora.jpg" alt="Finora: the home page of a fictional household" /></a>
 <h3><a href="https://github.com/Nithish-kumar-git/family-finance-tracker">Finora</a></h3>
-<p>Household finance app for expenses, budgets, assets and goals, with a Gemini assistant. The demo opens a fictional household and keeps your edits in your browser.</p>
-<p><sub>React · FastAPI · PostgreSQL · Gemini</sub></p>
+<p>A household’s entries, budgets, wealth and plans in one place, with a monthly report and a year-ahead view. The demo opens a fictional household and keeps your edits in your browser.</p>
+<p><sub>React · Vite · FastAPI · Gemini</sub></p>
 <p><a href="https://scintillating-donut-a597ff.netlify.app/">Live demo</a> · <a href="https://nithish-portfolio-seven.vercel.app/work/finora/">Case study</a></p>
 </td>
 </tr>
